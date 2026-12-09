@@ -1,0 +1,92 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:golden_apple",
+    "minecraft:enchanted_golden_apple",
+    { "id": "#cobblemon:berries/hp_recovery", "required": false },
+    {
+      "id": "cobblemon:potion",
+      "required": false
+    },
+    {
+      "id": "cobblemon:super_potion",
+      "required": false
+    },
+    {
+      "id": "cobblemon:hyper_potion",
+      "required": false
+    },
+    {
+      "id": "cobblemon:max_potion",
+      "required": false
+    },
+    {
+      "id": "cobblemon:full_restore",
+      "required": false
+    },
+    {
+      "id": "cobblemon:revive",
+      "required": false
+    },
+    {
+      "id": "cobblemon:max_revive",
+      "required": false
+    },
+    {
+      "id": "cobblemon:revival_herb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:energy_root",
+      "required": false
+    },
+    {
+      "id": "cobblemon:energy_powder",
+      "required": false
+    },
+    {
+      "id": "cobblemon:berry_juice",
+      "required": false
+    },
+    {
+      "id": "cobblemon:remedy",
+      "required": false
+    },
+    {
+      "id": "cobblemon:moomoo_milk",
+      "required": false
+    },
+    {
+      "id": "cobblemon:oran_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:sitrus_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:figy_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:wiki_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:mago_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:aguav_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:iapapa_berry",
+      "required": false
+    },
+    {
+      "id": "cobblemon:enigma_berry",
+      "required": false
+    }
+  ]
+}

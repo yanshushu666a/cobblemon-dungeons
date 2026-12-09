@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "cobblemon:normal_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fire_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:water_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:electric_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:grass_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ice_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fighting_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:poison_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ground_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:flying_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:psychic_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:bug_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:rock_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ghost_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:dragon_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:dark_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:steel_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fairy_gem",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "replace": false,
+  "values": [
+    "#procedural_dungeons:rewards/mega_held_items",
+    {
+      "id": "cobblemon:ability_shield",
+      "required": false
+    },
+    {
+      "id": "cobblemon:absorb_bulb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:air_balloon",
+      "required": false
+    },
+    {
+      "id": "cobblemon:assault_vest",
+      "required": false
+    },
+    {
+      "id": "cobblemon:big_root",
+      "required": false
+    },
+    {
+      "id": "cobblemon:binding_band",
+      "required": false
+    },
+    {
+      "id": "cobblemon:black_belt",
+      "required": false
+    },
+    {
+      "id": "cobblemon:black_glasses",
+      "required": false
+    },
+    {
+      "id": "cobblemon:black_sludge",
+      "required": false
+    },
+    {
+      "id": "cobblemon:blunder_policy",
+      "required": false
+    },
+    {
+      "id": "cobblemon:bright_powder",
+      "required": false
+    },
+    {
+      "id": "cobblemon:cell_battery",
+      "required": false
+    },
+    {
+      "id": "cobblemon:charcoal_stick",
+      "required": false
+    },
+    {
+      "id": "cobblemon:choice_band",
+      "required": false
+    },
+    {
+      "id": "cobblemon:choice_scarf",
+      "required": false
+    },
+    {
+      "id": "cobblemon:choice_specs",
+      "required": false
+    },
+    {
+      "id": "cobblemon:cleanse_tag",
+      "required": false
+    },
+    {
+      "id": "cobblemon:clear_amulet",
+      "required": false
+    },
+    {
+      "id": "cobblemon:covert_cloak",
+      "required": false
+    },
+    {
+      "id": "cobblemon:damp_rock",
+      "required": false
+    },
+    {
+      "id": "cobblemon:deep_sea_scale",
+      "required": false
+    },
+    {
+      "id": "cobblemon:deep_sea_tooth",
+      "required": false
+    },
+    {
+      "id": "cobblemon:destiny_knot",
+      "required": false
+    },
+    {
+      "id": "cobblemon:dragon_fang",
+      "required": false
+    },
+    {
+      "id": "cobblemon:eject_button",
+      "required": false
+    },
+    {
+      "id": "cobblemon:eject_pack",
+      "required": false
+    },
+    {
+      "id": "cobblemon:everstone",
+      "required": false
+    },
+    {
+      "id": "cobblemon:eviolite",
+      "required": false
+    },
+    {
+      "id": "cobblemon:expert_belt",
+      "required": false
+    },
+    {
+      "id": "cobblemon:exp_share",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fairy_feather",
+      "required": false
+    },
+    {
+      "id": "cobblemon:flame_orb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:float_stone",
+      "required": false
+    },
+    {
+      "id": "cobblemon:focus_band",
+      "required": false
+    },
+    {
+      "id": "cobblemon:focus_sash",
+      "required": false
+    },
+    {
+      "id": "cobblemon:grip_claw",
+      "required": false
+    },
+    {
+      "id": "cobblemon:hard_stone",
+      "required": false
+    },
+    {
+      "id": "cobblemon:heat_rock",
+      "required": false
+    },
+    {
+      "id": "cobblemon:heavy_duty_boots",
+      "required": false
+    },
+    {
+      "id": "cobblemon:icy_rock",
+      "required": false
+    },
+    {
+      "id": "cobblemon:iron_ball",
+      "required": false
+    },
+    {
+      "id": "cobblemon:kings_rock",
+      "required": false
+    },
+    {
+      "id": "cobblemon:lagging_tail",
+      "required": false
+    },
+    {
+      "id": "cobblemon:leftovers",
+      "required": false
+    },
+    {
+      "id": "cobblemon:life_orb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:light_ball",
+      "required": false
+    },
+    {
+      "id": "cobblemon:light_clay",
+      "required": false
+    },
+    {
+      "id": "cobblemon:loaded_dice",
+      "required": false
+    },
+    {
+      "id": "cobblemon:lucky_egg",
+      "required": false
+    },
+    {
+      "id": "cobblemon:luminous_moss",
+      "required": false
+    },
+    {
+      "id": "cobblemon:magnet",
+      "required": false
+    },
+    {
+      "id": "cobblemon:mental_herb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:metal_coat",
+      "required": false
+    },
+    {
+      "id": "cobblemon:metal_powder",
+      "required": false
+    },
+    {
+      "id": "cobblemon:metronome",
+      "required": false
+    },
+    {
+      "id": "cobblemon:miracle_seed",
+      "required": false
+    },
+    {
+      "id": "cobblemon:mirror_herb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:muscle_band",
+      "required": false
+    },
+    {
+      "id": "cobblemon:mystic_water",
+      "required": false
+    },
+    {
+      "id": "cobblemon:never_melt_ice",
+      "required": false
+    },
+    {
+      "id": "cobblemon:poison_barb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_anklet",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_band",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_belt",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_bracer",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_lens",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_weight",
+      "required": false
+    },
+    {
+      "id": "cobblemon:power_herb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:protective_pads",
+      "required": false
+    },
+    {
+      "id": "cobblemon:punching_glove",
+      "required": false
+    },
+    {
+      "id": "cobblemon:quick_claw",
+      "required": false
+    },
+    {
+      "id": "cobblemon:quick_powder",
+      "required": false
+    },
+    {
+      "id": "cobblemon:razor_claw",
+      "required": false
+    },
+    {
+      "id": "cobblemon:razor_fang",
+      "required": false
+    },
+    {
+      "id": "cobblemon:red_card",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ring_target",
+      "required": false
+    },
+    {
+      "id": "cobblemon:rocky_helmet",
+      "required": false
+    },
+    {
+      "id": "cobblemon:room_service",
+      "required": false
+    },
+    {
+      "id": "cobblemon:safety_goggles",
+      "required": false
+    },
+    {
+      "id": "cobblemon:scope_lens",
+      "required": false
+    },
+    {
+      "id": "cobblemon:sharp_beak",
+      "required": false
+    },
+    {
+      "id": "cobblemon:shed_shell",
+      "required": false
+    },
+    {
+      "id": "cobblemon:shell_bell",
+      "required": false
+    },
+    {
+      "id": "cobblemon:silk_scarf",
+      "required": false
+    },
+    {
+      "id": "cobblemon:silver_powder",
+      "required": false
+    },
+    {
+      "id": "cobblemon:smoke_ball",
+      "required": false
+    },
+    {
+      "id": "cobblemon:smooth_rock",
+      "required": false
+    },
+    {
+      "id": "cobblemon:soft_sand",
+      "required": false
+    },
+    {
+      "id": "cobblemon:soothe_bell",
+      "required": false
+    },
+    {
+      "id": "cobblemon:spell_tag",
+      "required": false
+    },
+    {
+      "id": "cobblemon:sticky_barb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:terrain_extender",
+      "required": false
+    },
+    {
+      "id": "cobblemon:throat_spray",
+      "required": false
+    },
+    {
+      "id": "cobblemon:toxic_orb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:twisted_spoon",
+      "required": false
+    },
+    {
+      "id": "cobblemon:utility_umbrella",
+      "required": false
+    },
+    {
+      "id": "cobblemon:weakness_policy",
+      "required": false
+    },
+    {
+      "id": "cobblemon:white_herb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:wide_lens",
+      "required": false
+    },
+    {
+      "id": "cobblemon:wise_glasses",
+      "required": false
+    },
+    {
+      "id": "cobblemon:zoom_lens",
+      "required": false
+    },
+    {
+      "id": "cobblemon:medicinal_leek",
+      "required": false
+    },
+    {
+      "id": "cobblemon:normal_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fire_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:water_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:grass_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:electric_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ice_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fighting_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:poison_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ground_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:flying_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:psychic_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:bug_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:rock_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:ghost_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:dragon_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:dark_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:steel_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fairy_gem",
+      "required": false
+    },
+    {
+      "id": "cobblemon:electric_seed",
+      "required": false
+    },
+    {
+      "id": "cobblemon:grassy_seed",
+      "required": false
+    },
+    {
+      "id": "cobblemon:misty_seed",
+      "required": false
+    },
+    {
+      "id": "cobblemon:psychic_seed",
+      "required": false
+    }
+  ]
+}

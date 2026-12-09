@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.proceduraldungeons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RumbleTrainerPpMixin", "SmartphoneItemMixin", "SmartphoneLookupMixin", "SmartphonePacketMixin", "CobbleBashGymMixin", "GymBattlePpMixin", "GymShowdownPpMixin", "GymPpUpdateMixin", "GymRealtimeMovesMixin", "GymDoublesMixin", "GymTrainerDialogueMixin"]
+}

@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "cobblemon:rare_candy", "required": false}
+  ]
+}

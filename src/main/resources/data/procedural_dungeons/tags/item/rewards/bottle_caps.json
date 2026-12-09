@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "cobblemon:health_candy", "required": false},
+    {"id": "cobblemon:mighty_candy", "required": false},
+    {"id": "cobblemon:tough_candy", "required": false},
+    {"id": "cobblemon:smart_candy", "required": false},
+    {"id": "cobblemon:courage_candy", "required": false},
+    {"id": "cobblemon:quick_candy", "required": false},
+    {"id": "cobblemon:bottle_cap", "required": false},
+    {"id": "cobblemon:silver_bottle_cap", "required": false},
+    {"id": "cobblemon:gold_bottle_cap", "required": false},
+    {"id": "cobblemon:golden_bottle_cap", "required": false},
+    {"id": "mega_showdown:bottle_cap", "required": false},
+    {"id": "mega_showdown:silver_bottle_cap", "required": false},
+    {"id": "mega_showdown:gold_bottle_cap", "required": false},
+    {"id": "mega_showdown:golden_bottle_cap", "required": false}
+  ]
+}

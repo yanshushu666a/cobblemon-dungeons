@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:compass" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": { "id": "procedural_dungeons:dungeon_reset" }
+}

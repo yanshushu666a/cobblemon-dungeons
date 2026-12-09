@@ -1,0 +1,20 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.149'
+}
+
+group = 'dev.proceduraldungeons'
+version = '0.26.2'
+base.archivesName = 'procedural-dungeons-neoforge-1.21.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.172'
+    runs {
+        client { client() }
+        server { server() }
+    }
+    mods {
+        procedural_dungeons { sourceSet sourceSets.main }
+    }
+}

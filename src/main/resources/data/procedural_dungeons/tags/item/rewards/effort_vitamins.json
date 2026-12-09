@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "cobblemon:hp_up", "required": false},
+    {"id": "cobblemon:protein", "required": false},
+    {"id": "cobblemon:iron", "required": false},
+    {"id": "cobblemon:calcium", "required": false},
+    {"id": "cobblemon:zinc", "required": false},
+    {"id": "cobblemon:carbos", "required": false}
+  ]
+}

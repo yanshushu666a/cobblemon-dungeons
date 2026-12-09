@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "cobblemon:exp_candy_xs", "required": false},
+    {"id": "cobblemon:exp_candy_s", "required": false},
+    {"id": "cobblemon:exp_candy_m", "required": false},
+    {"id": "cobblemon:exp_candy_l", "required": false},
+    {"id": "cobblemon:exp_candy_xl", "required": false}
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "values": [
+    {
+      "id": "mega_showdown:flame_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:splash_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:zap_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:meadow_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:icicle_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:fist_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:toxic_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:earth_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:sky_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:mind_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:insect_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:stone_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:spooky_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:draco_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:dread_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:iron_plate",
+      "required": false
+    },
+    {
+      "id": "mega_showdown:pixie_plate",
+      "required": false
+    }
+  ]
+}

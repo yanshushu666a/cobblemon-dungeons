@@ -1,0 +1,76 @@
+{
+  "values": [
+    {
+      "id": "cobblemon:silk_scarf",
+      "required": false
+    },
+    {
+      "id": "cobblemon:charcoal_stick",
+      "required": false
+    },
+    {
+      "id": "cobblemon:mystic_water",
+      "required": false
+    },
+    {
+      "id": "cobblemon:magnet",
+      "required": false
+    },
+    {
+      "id": "cobblemon:miracle_seed",
+      "required": false
+    },
+    {
+      "id": "cobblemon:never_melt_ice",
+      "required": false
+    },
+    {
+      "id": "cobblemon:black_belt",
+      "required": false
+    },
+    {
+      "id": "cobblemon:poison_barb",
+      "required": false
+    },
+    {
+      "id": "cobblemon:soft_sand",
+      "required": false
+    },
+    {
+      "id": "cobblemon:sharp_beak",
+      "required": false
+    },
+    {
+      "id": "cobblemon:twisted_spoon",
+      "required": false
+    },
+    {
+      "id": "cobblemon:silver_powder",
+      "required": false
+    },
+    {
+      "id": "cobblemon:hard_stone",
+      "required": false
+    },
+    {
+      "id": "cobblemon:spell_tag",
+      "required": false
+    },
+    {
+      "id": "cobblemon:dragon_fang",
+      "required": false
+    },
+    {
+      "id": "cobblemon:black_glasses",
+      "required": false
+    },
+    {
+      "id": "cobblemon:metal_coat",
+      "required": false
+    },
+    {
+      "id": "cobblemon:fairy_feather",
+      "required": false
+    }
+  ]
+}
