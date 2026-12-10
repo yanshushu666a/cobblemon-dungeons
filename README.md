@@ -2,6 +2,10 @@
 
 Procedural Dungeons 为 Minecraft 加入可反复挑战的随机单人地牢。带着钥匙开本，逐间清理战斗房、开宝箱，通关后选择继续深入或撤离。安装 Cobblemon 后，可以用自己的宝可梦队伍挑战野生宝可梦和训练家，并在楼层结束时选择招式奖励。
 
+## 推荐配合的整合包
+
+[方可梦大乱斗（B 站介绍）](https://www.bilibili.com/video/BV1h2kHzzEYp)
+
 ## 安装与进入地牢
 
 - **环境**　Minecraft Java 版 **1.21.1**、**NeoForge 21.1.x**、**Java 21**。在 [Releases](https://github.com/yanshushu666a/procedural-dungeons/releases) 下载模组 JAR，放入实例的 `mods` 目录。连接专用服务器时，客户端和服务器均需安装。
