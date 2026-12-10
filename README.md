@@ -1,6 +1,6 @@
-# Procedural Dungeons · 随机地牢
+# Cobblemon Dungeons · 随机地牢
 
-Procedural Dungeons 为 Minecraft 加入可反复挑战的随机单人地牢。带着钥匙开本，逐间清理战斗房、开宝箱，通关后选择继续深入或撤离。安装 Cobblemon 后，可以用自己的宝可梦队伍挑战野生宝可梦和训练家，并在楼层结束时选择招式奖励。
+Cobblemon Dungeons 为 Minecraft 加入可反复挑战的随机单人地牢。带着钥匙开本，逐间清理战斗房、开宝箱，通关后选择继续深入或撤离。安装 Cobblemon 后，可以用自己的宝可梦队伍挑战野生宝可梦和训练家，并在楼层结束时选择招式奖励。
 
 ## 推荐配合的整合包
 
@@ -8,7 +8,7 @@ Procedural Dungeons 为 Minecraft 加入可反复挑战的随机单人地牢。�
 
 ## 安装与进入地牢
 
-- **环境**　Minecraft Java 版 **1.21.1**、**NeoForge 21.1.x**、**Java 21**。在 [Releases](https://github.com/yanshushu666a/procedural-dungeons/releases) 下载模组 JAR，放入实例的 `mods` 目录。连接专用服务器时，客户端和服务器均需安装。
+- **环境**　Minecraft Java 版 **1.21.1**、**NeoForge 21.1.x**、**Java 21**。在 [Releases](https://github.com/yanshushu666a/cobblemon-dungeons/releases) 下载模组 JAR，放入实例的 `mods` 目录。连接专用服务器时，客户端和服务器均需安装。
 - **地牢钥匙**　用 **1 个铁锭、1 个末影珍珠、1 个紫水晶碎片**无序合成。创造模式可在物品栏获取，也可执行 `/give @s procedural_dungeons:dungeon_key`。
 - **入场和撤离**　右键钥匙进入个人副本。逐间清完敌人后继续前进，通关后右键终点的磁石进入下一层。想撤离时右键返程钥匙确认，也可使用 `/dungeon leave`。
 
