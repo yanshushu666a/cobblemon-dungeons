@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "neoforge:conditions": [{ "type": "procedural_dungeons:crafting_reset_enabled" }],
   "category": "misc",
   "ingredients": [
     { "item": "minecraft:compass" },

@@ -4,7 +4,7 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="procedural_dungeons"
-version="0.26.2"
+version="0.26.5"
 displayName="Procedural Dungeons"
 description="A craftable key opens newly generated solo combat dungeons."
 

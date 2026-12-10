@@ -55,11 +55,13 @@ public final class ProceduralDungeons {
 
     public ProceduralDungeons(IEventBus modBus, ModContainer container) {
         ITEMS.register(modBus);
+        DungeonCrafting.register(modBus);
         modBus.addListener(ProceduralDungeons::addCreativeItem);
         modBus.addListener(DungeonMovePayloads::register);
         modBus.addListener(DungeonExitPayloads::register);
         modBus.addListener(DungeonSmartphone::register);
         container.registerConfig(ModConfig.Type.SERVER, DungeonConfig.SPEC);
+        container.registerConfig(ModConfig.Type.STARTUP, DungeonCrafting.SPEC, ID + "-crafting.toml");
         NeoForge.EVENT_BUS.addListener(ProceduralDungeons::registerCommands);
         NeoForge.EVENT_BUS.addListener(ProceduralDungeons::tick);
         NeoForge.EVENT_BUS.addListener(ProceduralDungeons::clonePlayer);

@@ -48,6 +48,17 @@ Procedural Dungeons 为 Minecraft 加入可反复挑战的随机单人地牢。�
 - 指南针加红石可合成地牢进度重置器。在地牢外蹲下右键，清空存档中的通关层数和待领取的招式奖励。
 - 安装 Rumble Core 时，右键地牢或 CobbleBash 道馆训练家，在对话中选择单打或双打。双打中两名对手各带两只宝可梦，玩家一次仍控制一只。击败普通地牢双打训练家获得一轮六选一。
 
+## 配置物品合成
+
+首次启动后，在实例或专用服务器的 `config/procedural_dungeons-crafting.toml` 中可以分别调整以下开关。两项默认开启。单人游戏在客户端修改，专用服务器在服务端修改，修改后完整重启游戏或服务端。
+
+```toml
+allowKeyCrafting = true
+allowResetCrafting = true
+```
+
+将 `allowKeyCrafting` 或 `allowResetCrafting` 设为 `false` 后，对应的内置合成配方将从工作台和配方书移除。已有物品仍可使用，创造模式和 `/give` 仍可获取物品。
+
 ## 配置怪物和奖励
 
 启动后，找到实例或专用服务器的 `config/procedural_dungeons-server.toml`。要只覆盖一个存档，可把它复制到该存档的 `serverconfig/` 下再修改。改完重启服务端或重新进入单人世界，配置用于新开的副本。

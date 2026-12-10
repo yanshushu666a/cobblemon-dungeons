@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "neoforge:conditions": [{ "type": "procedural_dungeons:crafting_key_enabled" }],
   "category": "misc",
   "ingredients": [
     {

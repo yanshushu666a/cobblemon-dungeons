@@ -37,12 +37,21 @@ public final class DungeonGymDoubles {
         }
         try {
             Api api = Api.INSTANCE;
-            Object gym = api.refGymType().invoke(trainerRef);
-            Object slot = api.refSlot().invoke(trainerRef);
-            Object format = DungeonGym.battleFormat(api.format(), doubles);
+            String gym = (String) api.refGymType().invoke(trainerRef);
+            int slot = (int) api.refSlot().invoke(trainerRef);
+            if (doubles) {
+                // Rumble Core's CobbleBash bridge opens a single opponent regardless of the requested format.
+                String trainerId = (String) api.trainerId().invoke(unit);
+                if (!start(player, gym, slot, trainerId)) {
+                    player.displayClientMessage(Component.translatable("procedural_dungeons.trainer_start_failed"), true);
+                }
+                return;
+            }
+            Object format = DungeonGym.battleFormat(api.format(), false);
             api.startTrainerBattle().invoke(null, player, gym, slot, unit, format);
         } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
             ProceduralDungeons.LOGGER.warn("Could not start the selected gym battle format", error);
+            player.displayClientMessage(Component.translatable("procedural_dungeons.trainer_start_failed"), true);
         }
     }
 
@@ -123,7 +132,7 @@ public final class DungeonGymDoubles {
 
     private record Api(Method active, Method gymType, Method slot, Method stage, Method unit, Method requiredStage,
                        Method trainer, Method entity, Method team, Method victory, Method clonePokemon,
-                       Class<?> format, Method refGymType, Method refSlot, Method startTrainerBattle) {
+                       Class<?> format, Method refGymType, Method refSlot, Method trainerId, Method startTrainerBattle) {
         private static final Api INSTANCE = resolve();
 
         private static Api resolve() {
@@ -144,7 +153,8 @@ public final class DungeonGymDoubles {
                     command.getMethod("handleTrainerVictory", ServerPlayer.class, String.class, int.class, unit),
                     Class.forName("com.cobblemon.mod.common.pokemon.Pokemon")
                         .getMethod("clone", boolean.class, RegistryAccess.class), format, ref.getMethod("gymType"),
-                    ref.getMethod("slotId"), command.getMethod("startTrainerBattle", ServerPlayer.class, String.class,
+                    ref.getMethod("slotId"), unit.getMethod("getTrainerIdPart"),
+                    command.getMethod("startTrainerBattle", ServerPlayer.class, String.class,
                         int.class, unit, format));
             } catch (ReflectiveOperationException error) {
                 throw new IllegalStateException("Could not resolve gym doubles integration", error);

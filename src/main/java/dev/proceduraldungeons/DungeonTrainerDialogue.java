@@ -25,7 +25,7 @@ public final class DungeonTrainerDialogue {
             Object speaker = api.speaker.newInstance(api.text.newInstance(name.copy()), null, null);
             Object prompt = api.text.newInstance(Component.translatable(KEY + "prompt"));
             Object page = api.page.newInstance("choose", "trainer", List.of(prompt), null,
-                api.choices(choose), null, null, List.of(), close);
+                api.choices(choose, "doubles_reward"), null, null, List.of(), close);
             Object dialogue = api.dialogue.newInstance(List.of(page), BACKGROUND, close,
                 Map.of("trainer", speaker), api.noop);
             api.start.invoke(null, player, dialogue);
@@ -41,7 +41,7 @@ public final class DungeonTrainerDialogue {
             Api api = Api.INSTANCE;
             List<?> pages = (List<?>) api.pages.invoke(dialogue);
             if (!pages.isEmpty()) {
-                api.setInput.invoke(pages.getFirst(), api.choices(choose));
+                api.setInput.invoke(pages.getFirst(), api.choices(choose, "doubles"));
             }
         } catch (ReflectiveOperationException | RuntimeException | LinkageError error) {
             ProceduralDungeons.LOGGER.warn("Could not add format choices to the gym dialogue", error);
@@ -97,15 +97,15 @@ public final class DungeonTrainerDialogue {
             noop = function(action, (proxy, method, args) -> null);
         }
 
-        private Object choices(Consumer<Boolean> choose) throws ReflectiveOperationException {
+        private Object choices(Consumer<Boolean> choose, String doublesLabel) throws ReflectiveOperationException {
             return options.newInstance(List.of(
-                option("singles", closeAction(ignored -> choose.accept(false))),
-                option("doubles", closeAction(ignored -> choose.accept(true))),
-                option("cancel", closeAction(ignored -> {}))), null, true);
+                option("singles", "singles", closeAction(ignored -> choose.accept(false))),
+                option("doubles", doublesLabel, closeAction(ignored -> choose.accept(true))),
+                option("cancel", "cancel", closeAction(ignored -> {}))), null, true);
         }
 
-        private Object option(String id, Object handler) throws ReflectiveOperationException {
-            return option.newInstance(text.newInstance(Component.translatable(KEY + id)), id, handler, always, always);
+        private Object option(String id, String label, Object handler) throws ReflectiveOperationException {
+            return option.newInstance(text.newInstance(Component.translatable(KEY + label)), id, handler, always, always);
         }
 
         private Object closeAction(Consumer<Object> next) {
